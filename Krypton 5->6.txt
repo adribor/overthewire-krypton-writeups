@@ -1,0 +1,11 @@
+--Level Goal
+FA can break a known key length as well. Lets try one last polyalphabetic cipher, but this time the key length is unknown. Note: the text is writen in American English
+
+Enjoy.
+
+--My Idea
+To decrypt without a keylenght I used a programm to guess the lenght "https://www.dcode.fr/vigenere-cipher".
+I went from the most probable keylenght to the least in order to find the code and finally I got it.
+
+--Key
+[REDACTED]

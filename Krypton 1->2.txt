@@ -1,0 +1,8 @@
+--Level Goal
+The password for level 2 is in the file ‘krypton2’. It is ‘encrypted’ using a simple rotation. It is also in non-standard ciphertext format. When using alpha characters for cipher text it is normal to group the letters into 5 letter clusters, regardless of word boundaries. This helps obfuscate any patterns. This file has kept the plain text word boundaries and carried them to the cipher text. Enjoy!
+
+--My Idea
+I fistly saw the README and told me that used ROT13 to encrypt the data so I use the command "cat krypton2 | tr 'A-Za-z' 'N-ZA-Mn-za-m'" to decrypt.
+
+--Key
+[REDACTED]
